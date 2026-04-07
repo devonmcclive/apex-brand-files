@@ -1,0 +1,103 @@
+{
+  "organization": {
+    "name": "Apex Regenerative Institute",
+    "type": "Physician-owned regenerative medicine clinic",
+    "website": "https://apexregeninstitute.com",
+    "founded": "2026",
+    "location": {
+      "address": "2111 Kirkwood Blvd, Suite 110b",
+      "city": "Southlake",
+      "state": "TX",
+      "zip": "76092",
+      "country": "US",
+      "service_area": "Dallas-Fort Worth Metroplex, North Texas"
+    },
+    "contact": {
+      "phone": "(972) 768-2328",
+      "email": "hello@apexregeninstitute.com",
+      "hours": "Tuesday through Friday, 10:00 AM to 5:00 PM",
+      "closed": "Saturday, Sunday, Monday"
+    },
+    "model": "Cash-pay / Direct-pay",
+    "telehealth": "Available throughout Texas"
+  },
+  "physician": {
+    "name": "Dr. Farhan Abdullah",
+    "degree": "DO (Doctor of Osteopathic Medicine)",
+    "title": "Founder and Medical Director",
+    "board_certification": "American Board of Internal Medicine (ABIM)",
+    "active_clinical_practice": "Hospitalist at Methodist Dallas Medical Center and Methodist Southlake Medical Center",
+    "advanced_certifications": [
+      "Institute for Functional Medicine (IFM) - Functional Medicine",
+      "Hormonal Health Institute (HHI) - Bioidentical Hormone Replacement Therapy",
+      "R3 Stem Cell Institute - Stem Cell and Regenerative Therapy",
+      "The Ketamine Academy - IV Ketamine Infusion Therapy"
+    ],
+    "academic_appointments": [
+      {
+        "role": "Instructor",
+        "institution": "UT Southwestern Medical Center"
+      },
+      {
+        "role": "Assistant Professor",
+        "institution": "TCU School of Medicine / UNTHSC (TCOM)"
+      }
+    ]
+  },
+  "services": [
+    {
+      "name": "Stem Cell Therapy",
+      "category": "Regenerative Medicine",
+      "description": "Targeted stem cell treatments for joints, soft tissue, neurological conditions, and systemic rejuvenation."
+    },
+    {
+      "name": "Exosome Therapy",
+      "category": "Regenerative Medicine",
+      "description": "Next-generation cell signaling therapy that directs tissue repair and regeneration at the molecular level."
+    },
+    {
+      "name": "PRP Therapy (Platelet-Rich Plasma)",
+      "category": "Regenerative Medicine",
+      "description": "Concentrated platelet-rich plasma to accelerate healing, restore hair growth, and rejuvenate tissue."
+    },
+    {
+      "name": "Testosterone Replacement Therapy (TRT)",
+      "category": "Hormone Optimization",
+      "description": "Comprehensive hormone analysis and physician-guided TRT protocols for men."
+    },
+    {
+      "name": "Women's Bioidentical Hormone Therapy (BHRT)",
+      "category": "Hormone Optimization",
+      "description": "Bioidentical hormone replacement tailored to individual labs and symptoms for perimenopause, menopause, and hormonal imbalances."
+    },
+    {
+      "name": "Medical Weight Loss",
+      "category": "Weight Management",
+      "description": "Physician-supervised weight management combining GLP-1 receptor agonists, metabolic optimization, and functional medicine labs."
+    },
+    {
+      "name": "IV Ketamine Therapy",
+      "category": "Mental Health / Pain Management",
+      "description": "Clinician-administered ketamine infusions for treatment-resistant depression, anxiety, PTSD, and chronic pain."
+    },
+    {
+      "name": "IV Nutrient Therapy",
+      "category": "Wellness / Recovery",
+      "description": "Custom intravenous vitamin and mineral infusions for recovery, immune support, and performance optimization."
+    },
+    {
+      "name": "Comprehensive Lab Testing",
+      "category": "Diagnostics",
+      "description": "Advanced diagnostic lab panels for hormones, metabolic markers, nutritional status, and organ function."
+    }
+  ],
+  "differentiators": [
+    "Physician-owned and physician-operated (not a business-owned clinic with hired providers)",
+    "Dr. Abdullah is an active hospitalist who still practices hospital medicine weekly",
+    "Academic faculty at UT Southwestern and TCU School of Medicine",
+    "Evidence-informed approach with transparency about treatment limitations",
+    "Comprehensive diagnostics before every treatment plan",
+    "Board-certified in internal medicine (ABIM), not just regenerative certifications"
+  ],
+  "last_updated": "2026-04-07"
+}
